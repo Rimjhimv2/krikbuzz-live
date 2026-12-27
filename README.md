@@ -1,5 +1,8 @@
 # Krikbuzz Live
 
+**Live Demo:** https://krikbuzz-live-94p7.onrender.com  
+**Repository:** https://github.com/Rimjhimv2/krikbuzz-live
+
 A real-time, mobile-first cricket match centre engineered for sub-second ball-by-ball fan-out, lossless reconnect replay, over predictions, AI-moderated fan chat, and grounded match Q&A.
 
 ## Features Implemented
